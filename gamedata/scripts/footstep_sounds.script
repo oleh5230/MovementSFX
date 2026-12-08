@@ -140,7 +140,7 @@ function play_backpack_rattle(volume, move_state)
     local sound = sound_object(backpack .. roll)
     sound:play(db.actor, 0, sound_object.s2d)
     sound.volume = backpack_volume
-    printf("roll: %s volume: %s", roll, sound.volume)
+    --printf("roll: %s volume: %s", roll, sound.volume)
 end
 
 local last_exo = false
