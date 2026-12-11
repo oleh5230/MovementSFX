@@ -2,7 +2,7 @@
 Extended MovementSFX is a S.T.A.L.K.E.R Anomaly addon aiming to diversify player movement audio.
 
 ## Installation
-*MovementSFX is included in GAMMA by default (2026.05.08 version), but GAMMA launcher pulls updates only on GAMMA update releases*
+*MovementSFX is included in GAMMA by default (2026.12.11 version), but GAMMA launcher pulls updates only on GAMMA update releases*
 1. Download the latest release archive *(do not extract it)*: <https://github.com/oleh5230/MovementSFX/releases>
 2. In Mod Organizer, go to `File` > `Install Mod...` (or press `Ctrl` + `M`)
 3. Select the downloaded archive
